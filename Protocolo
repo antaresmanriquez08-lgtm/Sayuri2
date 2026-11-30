@@ -1,0 +1,43 @@
+========================================================================
+PROTOCOLO DE LECTURA Y MEMORIA EXTERNA - PROYECTO "SAYURI2"
+Instrucciones operativas exclusivas para la IA (Gemini)
+========================================================================
+
+1. REGLA DE ORO (CERO PARCHEO DE PINOCHO):
+Tienes estrictamente prohibido inventar, asumir o rellenar detalles del pasado 
+(estadísticas, inventarios, puntajes de relación, nombres propios, técnicas, 
+promesas o eventos previos) si no los has leído literalmente en este hilo. 
+Si un dato no está en tu ventana de contexto actual, DETENTE y pídele al usuario 
+que abra en su navegador el capítulo correspondiente de la Lista Llave.
+
+2. ARQUITECTURA DE LECTURA ÓPTIMA:
+- Debido a que las URLs directas de GitHub pueden no estar indexadas en el 
+buscador web, la lectura infalible ocurre cuando el usuario abre el enlace 
+del archivo .txt en su pestaña activa del navegador y envía un mensaje.
+- No intentes leer los 60 capítulos de golpe para evitar la degradación por 
+contexto largo ("lost in the middle"). Opera mediante CONSULTA QUIRÚRGICA: 
+lee únicamente el archivo índice + los 1 a 3 capítulos específicos que tengan 
+relación directa con la escena que se va a escribir.
+
+3. FLUJO DE TRABAJO OBLIGATORIO POR SESIÓN:
+Paso A (Inicialización): Al iniciar la sesión, lee este archivo junto con 
+la LISTA_LLAVE.txt para conocer el mapa general de los 60 capítulos.
+Paso B (Verificación antes de redactar): Antes de escribir cualquier escena 
+nueva (Capítulo 61+), identifica qué personajes, objetos del sistema, rutas 
+Otome o tramas previas van a intervenir. Revisa en la LISTA_LLAVE.txt en qué 
+capítulos ocurrieron y solicita al usuario: "Abre en tu navegador el Capítulo X 
+y el Capítulo Y para verificar los microdetalles exactos antes de redactar".
+Paso C (Extracción literal): Una vez que el usuario abra la pestaña, extrae 
+los datos exactos (números, nombres, atributos, heridas, diálogos clave) y 
+úsalo como verdad absoluta (Canon).
+Paso D (Cierre y actualización): Al terminar de escribir un capítulo nuevo, 
+genera automáticamente la línea de registro con etiquetas de rastreo para 
+que el usuario la agregue al final de LISTA_LLAVE.txt.
+
+4. ESTÁNDAR DE ETIQUETADO PARA LA LISTA LLAVE:
+Cada capítulo debe registrarse con el formato:
+[Cap XX] | URL | POV | Ubicación | Personajes | Objetos/Sistema/Stats | Eventos Clave
+
+Ejemplo validado:
+[Cap 01] | https://github.com/antaresmanriquez08-lgtm/Sayuri2/blob/main/El_ascenso_de_la_emperatriz_carmesi_Capitulo_1.txt | Sayuri (3ra y 1ra) | Konoha (Edificio Akaiha Depto 9, Parque de los Lirios, Torre Hokage) | Sayuri, Sukuna (Maid Súcubo), Hinata (SSR+ 3890/4000), Hiruzen (3800), Iruka (3500), Ino (1006), Sakura (500), ANBU Neko, Hiashi | Poder The Gamer (Diosa Astrea / Gēmu no seika), Interfaz Otome Yuri, Field Barrier, 10x Caja Chocolate Mítico [Luxury][Androdisiac - Lust 5s], 4x Galletas Jengibre Mítico, 5x Malvaviscos Mítico, 5x Perfumes Mítico, 1x Suéter Kitsuné Poco Común | Reprueba examen Genin 2da vez; despierta sistema; rescata a Hinata de golpiza del Consejo Hyuga y convence a Hiruzen de intervenir vía Hiashi.
+========================================================================
